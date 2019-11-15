@@ -2,8 +2,9 @@
 ## About?
 
 1. API Vs Implementation
-1. Java EE (Metaphorically Dead) Then Jakarta EE
-1. Microprofile
+1. [Java EE](https://en.wikipedia.org/wiki/Java_Platform,_Enterprise_Edition) (Metaphorically Dead) Then [Jakarta EE](https://jakarta.ee/)
+1. [Microprofile](https://microprofile.io/)
 1. Other Vendors?
 1. Graal VM
 1. Kubernetes
+1. Openshift / Kubernetes
