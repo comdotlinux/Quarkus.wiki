@@ -4,3 +4,5 @@
 1. [Microprofile Github Sources](https://github.com/eclipse?utf8=%E2%9C%93&q=microprofile&type=&language=en)
 1. [Quarkus Guides](https://quarkus.io/guides/)
 1. [QuarkEE](http://www.adam-bien.com/roller/abien/entry/quarkee_the_java_ee_stic)
+1. [Burr Sutter's blog](https://burrsutter.com) and his [Sessions](https://burrsutter.com/2019-developer-events/)
+1. [Burr Sutter's Presentation](https://burrsutter.com/wp-content/uploads/2019/06/Philly-E2E_-Quarkus-Supersonic-Subatomic-Java.pdf)
