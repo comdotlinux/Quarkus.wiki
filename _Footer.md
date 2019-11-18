@@ -20,3 +20,4 @@
 * [Minishift](https://www.okd.io/minishift/) | [Installation](https://docs.okd.io/latest/minishift/getting-started/preparing-to-install.html)
 * Issues running images? [Image Guidelines](https://docs.okd.io/latest/creating_images/guidelines.html#use-uid) |  [Enable Images to Run with USER / root in the Dockerfile](https://docs.okd.io/latest/admin_guide/manage_scc.html#enable-images-to-run-with-user-in-the-dockerfile)
 * [ngroak](https://ngrok.com/)
+* [Prometheus.yml ConfigMap](https://gist.github.com/gurukulkarni/eeab32d87abc7b5de935dbd237973e1e)
