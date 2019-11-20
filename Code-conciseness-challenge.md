@@ -2,6 +2,8 @@
 Answers should be submitted Using [![Gitter](https://badges.gitter.im/QuarkusMeetup/community.svg)](https://gitter.im/QuarkusMeetup/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge) Or 
 [![Slack](https://img.shields.io/badge/chat-on%20slack-blue)](https://join.slack.com/t/idnowmeetups/shared_invite/enQtODQyMTY4MzcyMTc2LTBiY2Y3ZGFlNjNmYzcyMDZjYjNiMDI0MzQwMTY2ZjA2MDNlNTMwOTU2N2Q4MDNmMDYzNTc5NGFhYjJmMmVkYjI)
 
+If we have a winner we will announce after the meetup, or on Thursday
+
 ## Given a List of Persons, create 2 methods / functions which return:
 1. A Map of Ages with Set of names (so no duplicate names)
 1. A Map of Names with Set of ages (no duplicate ages)
