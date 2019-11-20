@@ -6,3 +6,4 @@
 1. [QuarkEE](http://www.adam-bien.com/roller/abien/entry/quarkee_the_java_ee_stic)
 1. [Burr Sutter's blog](https://burrsutter.com) and his [Sessions](https://burrsutter.com/2019-developer-events/)
 1. [Burr Sutter's Presentation](https://burrsutter.com/wp-content/uploads/2019/06/Philly-E2E_-Quarkus-Supersonic-Subatomic-Java.pdf)
+1. [Adam Bien](http://adam-bien.com)
