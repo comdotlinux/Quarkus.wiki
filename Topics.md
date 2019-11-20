@@ -17,4 +17,5 @@
     * `export URL="http://$(oc get route | grep quarkus | awk '{print $2}')"`
     * `echo "Application URL: $URL"`
     * `curl $URL/endpoint_here && echo`
+* [Authorization](https://quarkus.io/guides/security-keycloak-authorization) using [Keycloak](https://www.keycloak.org/)
 * [Quarkus Panache](https://quarkus.io/guides/hibernate-orm-panache) -- Depending upon time
