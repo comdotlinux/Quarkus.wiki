@@ -1,5 +1,6 @@
 ### Interesting links
 1. [![Gitter](https://badges.gitter.im/QuarkusMeetup/community.svg)](https://gitter.im/QuarkusMeetup/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
+1. [![Slack](https://img.shields.io/badge/chat-on%20slack-blue)](https://join.slack.com/t/idnowmeetups/shared_invite/enQtODQyMTY4MzcyMTc2LTBiY2Y3ZGFlNjNmYzcyMDZjYjNiMDI0MzQwMTY2ZjA2MDNlNTMwOTU2N2Q4MDNmMDYzNTc5NGFhYjJmMmVkYjI)
 1. [Microprofile Umbrella Project](https://microprofile.io/project/eclipse/microprofile)
 1. [Microprofile Github Sources](https://github.com/eclipse?utf8=%E2%9C%93&q=microprofile&type=&language=en)
 1. [Quarkus Guides](https://quarkus.io/guides/)
