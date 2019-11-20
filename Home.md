@@ -4,6 +4,6 @@
 
 ***
 ### Agenda
-* [Info](https://github.com/gurukulkarni/Quarkus/wiki/Info)
-* [Live Coding](https://github.com/gurukulkarni/Quarkus/wiki/Topics)
+* [Info](https://github.com/gurukulkarni/Quarkus/wiki/1.-Info)
+* [Live Coding](https://github.com/gurukulkarni/Quarkus/wiki/2.-Topics)
 
