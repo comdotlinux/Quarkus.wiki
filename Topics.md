@@ -4,7 +4,7 @@
     * Profiles
     * Sources / Vault
     * example generation / searching
-* [Microprofile Metrics](https://microprofile.io/project/eclipse/microprofile-metrics) with [Quarkus](https://quarkus.io/guides/microprofile-metrics)
+* [Microprofile Metrics](https://github.com/eclipse/microprofile-metrics/blob/master/spec/src/main/asciidoc/app-programming-model.adoc#app-programming-model) with [Quarkus](https://quarkus.io/guides/microprofile-metrics)
 * [Health Checks](https://microprofile.io/project/eclipse/microprofile-health) with [Quarkus](https://quarkus.io/guides/microprofile-health)
 * [OpenAPI](https://microprofile.io/project/eclipse/microprofile-open-api) / [Swagger UI](https://swagger.io/tools/swagger-ui/) with [Quarkus](https://quarkus.io/guides/openapi-swaggerui)
 * [Microprofile Fault Tolerance](https://microprofile.io/project/eclipse/microprofile-fault-tolerance) with [Quarkus](https://quarkus.io/guides/microprofile-fault-tolerance)
